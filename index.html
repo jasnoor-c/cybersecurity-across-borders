@@ -76,14 +76,15 @@ details{border:1px solid var(--line);padding:10px 18px;margin:10px 0}summary{cur
 <p>Governments run courts, health services, schools and pensions online, which makes them targets. We compare eight countries, in four pairs, to see how laws, technical capacity and government organisation relate to what public bodies experience.</p></div>
 <div class="stats" aria-label="Project at a glance"><div class="stat" style="--b:#d3ede9"><b data-n="8">8</b>countries</div><div class="stat" style="--b:#e4d9fb"><b data-n="4">4</b>groups</div><div class="stat" style="--b:#ffe3cf"><b data-n="3">3</b>dimensions</div><div class="stat" style="--b:#fbeab5"><b data-n="2">2</b>questions</div></div>
 <h2>Research questions <small class="sans" style="font-size:.8rem;color:var(--mut)">(tap to open)</small></h2>
-<details><summary>1. Do countries with stronger cyber laws see lower costs from attacks on public-sector bodies?</summary><p>Not in a way we can show. Strong rated countries still had weak controls inside public bodies, and comparable public-sector cost figures are rarely published. See Implications.</p></details>
-<details><summary>2. Can a country with a smaller security budget get similar protection to one with heavy regulation and spending?</summary><p>Rwanda, a low-income country, reaches the top ITU tier, which suggests budget is not the only factor. Our sources have little spending data, so we treat this as a pattern, not proof.</p></details>
+<details><summary>1. Do countries with stronger cyber laws see lower costs from attacks on public-sector bodies?</summary><p>Not in a way we can show. Strong rated countries still had weak controls inside public bodies, and comparable public-sector cost figures are rarely published.</p></details>
+<details><summary>2. Can a country with a smaller security budget get similar protection to one with heavy regulation and spending?</summary><p>Rwanda, a low-income country, reaches the top ITU tier (overall score 98.08), which suggests budget is not the only factor. Our sources have little spending data, so we treat this as a pattern, not proof.</p></details>
 <h2>Explore the country groups</h2><div class="grid" id="homecards"></div>
 <p class="note">Group labels describe our pairing only. They are not rankings. The World Bank income class is shown as a small reference tag.</p></section>
 
 <section class="page" id="why"><h1>Why this project</h1>
-<p>Cyber-readiness ratings can make national defence look like a checklist. We wanted to test whether strong laws, agencies and spending show up as protection for the public bodies that run courts, health services, schools and pensions, and whether countries with far smaller budgets can protect those bodies in comparable ways.</p>
-<p>This is the work of Ctrl+Alt+Elite for INFO 410: Cybersecurity Across Borders (Anmol Gill, Jasnoor Chimni, Sophia Tounalom, George Lee). Each researcher studied two countries closely, and we then compared across pairs.</p>
+<ul><li>Examine how cybersecurity preparedness and funding varies across countries with different economic backgrounds</li>
+<li>Dive into the relationship between national cybersecurity protocols and cyberattacks affecting public sectors.</li>
+<li>Evaluate three key factors:<ul><li><b>Legal Preparedness:</b> Cybersecurity laws and policies</li><li><b>Technical Capabilities:</b> Incident response teams and technical resources</li><li><b>Government Organization:</b> National cybersecurity agencies, strategies, and frameworks</li></ul></li></ul>
 <h2>Who it is for</h2>
 <div class="tabset"><div class="chips" role="group" aria-label="Audience"><button class="chip">Students</button><button class="chip">General readers</button></div>
 <div class="panel"><p>Students and instructors in cybersecurity and public policy who want a clear, sourced comparison across very different contexts.</p></div>
@@ -102,37 +103,21 @@ details{border:1px solid var(--line);padding:10px 18px;margin:10px 0}summary{cur
 <p>The ITU index records whether such measures exist, not how well they work. That gap is what this project examines.</p></section>
 
 <section class="page" id="explorer"><h1>Interactive explorer</h1>
-<p>Filter by group and switch metrics. Values appear only where our sources report them; “not reported” means no figure in our research, not a score of zero.</p>
-<div class="explorer"><h2 style="margin-top:0">Filters</h2>
-<div class="sans" style="font-size:.85rem">Group</div><div class="chips" id="gf" role="group" aria-label="Filter by group"></div>
-<div class="sans" style="font-size:.85rem">Metric (bar chart)</div><div class="chips" id="mf" role="group" aria-label="Choose metric"></div><div class="sans" style="font-size:.85rem">Sort bars</div><div class="chips" id="sf" role="group" aria-label="Sort bars"></div></div>
+<p>Filter by group and select any bar or marker to see that country’s details.</p>
+<div class="explorer"><h2 style="margin-top:0">Filter</h2>
+<div class="sans" style="font-size:.85rem">Group</div><div class="chips" id="gf" role="group" aria-label="Filter by group"></div></div>
 <div class="explorer"><h2 style="margin-top:0">1. Where each country sits on the ITU index</h2>
 <div id="gci" role="img" aria-label="ITU Global Cybersecurity Index 2024 tiers by country"></div>
-<p class="note">How to read: the shaded columns are the ITU’s five tiers (T1 Role-modelling, T2 Advancing, T3 Establishing, T4 Evolving, T5 Building; cut-offs 95, 85, 70 and 55). A long bar shows the range of the country’s tier when only the tier is known. A dot marks an exact overall score. Countries with no ITU result in our sources are labelled.</p></div>
-<div class="explorer"><h2 style="margin-top:0">2. One metric across countries</h2>
-<div id="bar" role="img" aria-label="Bar chart of selected metric"></div><p class="note" id="barnote"></p></div>
-<div class="explorer"><h2 style="margin-top:0">3. Cyber-readiness vs income (log scale)</h2>
+<p class="note">How to read: the shaded columns are the ITU’s five tiers (T1 Role-modelling, T2 Advancing, T3 Establishing, T4 Evolving, T5 Building; cut-offs 95, 85, 70 and 55). The coloured bar shows each country’s tier range and the dot marks its exact overall score.</p></div>
+<div class="explorer"><h2 style="margin-top:0">2. Cyber-readiness vs income (log scale)</h2>
 <div id="sc" role="img" aria-label="Scatter plot of ITU readiness against income per person, log scale"></div>
-<p class="note">How to read: each marker is a country, labelled by name. Income per person is on a log scale, so each gridline is ten times the last. Vertical bars show a tier’s score range where only the tier is known.</p>
+<p class="note">How to read: each marker is a country, labelled by name and overall score. Income per person is on a log scale, so each gridline is ten times the last. Income values are approximate World Bank figures.</p>
 <div class="take"><b>Takeaway:</b> Income and readiness tier do not line up one-to-one. Rwanda (low income) and Brazil (upper-middle income) are both Tier 1, while Burkina Faso (low income) is Tier 3, South Africa and China (upper-middle income) are Tier 2, and Singapore (high income) is Tier 1. Income alone does not explain these differences. With few countries this is descriptive, not statistical.</div></div>
-<div class="take" id="cd" aria-live="polite">Select any bar, tier bar or marker above to see that country’s details here.</div>
-<div class="explorer"><h2 style="margin-top:0">Data table</h2><div class="scroll"><table id="dt"></table></div>
-<p class="note">— = not in our sources. Income per person is approximate (World Bank Atlas, USD) and should be checked before reuse.</p></div></section>
+<div class="take" id="cd" aria-live="polite">Select any bar, tier bar or marker above to see that country’s details here.</div></section>
 
 <div id="groups"></div>
 
-<section class="page" id="implications"><h1>Implications</h1>
-<div class="tabset"><div class="chips" role="group" aria-label="Research question"><button class="chip">Question 1: laws and costs</button><button class="chip">Question 2: budgets</button></div>
-<div class="panel"><p>Our evidence does not show a clean link between strong laws and lower costs. Brazil and South Africa have similar legal patchworks, and audits in both found basic gaps in public bodies. China’s punitive model and Singapore’s co-regulatory model both look strong on paper, but we found no comparable public-sector cost figures for either. Where cost data exist (IBM’s South Africa estimate) they cover organisations in general.</p><p><b>Team interpretation, not tested:</b> heavy executive penalties may discourage disclosure of lower-tier incidents, while very short reporting windows may push agencies toward automated detection.</p></div>
-<div class="panel"><p>Rwanda, low income, reaches Tier 1 with a near-maximum capacity score, while Burkina Faso, also low income, is Tier 3. Singapore reaches Tier 1 with targeted frameworks (quantum-safe migration, agentic AI guidance), and China’s large baseline scheme leaves uneven maturity at local government level, according to the team’s research. Budget alone does not appear to decide outcomes, but our sources include little spending data, so this stays a pattern.</p></div></div>
-<h2>Where cheaper measures may work <small class="sans" style="font-size:.8rem;color:var(--mut)">(tap to open)</small></h2>
-<details><summary>Incident-reporting rules</summary><p>Burkina Faso’s 48-hour rule and Singapore’s 2-hour rule for critical infrastructure cost little to write and force detection and escalation.</p></details>
-<details><summary>Tested backups and recovery plans</summary><p>Brazil’s court and Burkina Faso’s SOFITEX both restored systems from backups.</p></details>
-<details><summary>Basic controls</summary><p>Brazil’s court added two-factor authentication after its attack, and Brazil’s audit court found gaps in vulnerability management.</p></details>
-<details><summary>Awareness and skills programmes with partners</summary><p>Rwanda’s awareness month brings schools, telecom companies and specialists together.</p></details>
-<details><summary>Regulators that enforce against government bodies</summary><p>Brazil’s ANPD and South Africa’s Information Regulator have both acted against government departments.</p></details>
-<p class="note">These are patterns in a small sample, not proof that any measure reduces harm.</p>
-</section>
+
 
 <section class="page" id="takeaways"><h1>Takeaways</h1>
 <ol><li>A high ranking says measures exist, not that a given agency can withstand an attack. Even top-tier countries showed weak controls inside public bodies.</li>
@@ -141,9 +126,10 @@ details{border:1px solid var(--line);padding:10px 18px;margin:10px 0}summary{cur
 <li>Limited public reporting makes it hard to know how many attacks occur.</li>
 <li>When comparing countries, check what each source measures and in which year. Indexes, audits and cost estimates are not directly comparable.</li></ol></section>
 
-<section class="page" id="method"><h1>Method and limitations</h1>
-<h2>Method</h2>
-<p>We compared eight countries in four pairs on legal frameworks, technical capacity (response teams, resources) and government organisation (agencies, strategies). Quantitative sources are the ITU Global Cybersecurity Index, the National Cyber Security Index, the UN E-Government Development Index, World Bank indicators and income classes, and the CSIS/CISSM incident database. Qualitative findings come from laws, audit reports, official statements and incident reporting.</p>
+<section class="page" id="method"><h1>Methodology and limitations</h1>
+<h2>Methodology</h2>
+<p>We compared eight countries in four pairs on legal frameworks, technical capacity (response teams, resources) and government organisation (agencies, strategies). Quantitative sources are the ITU Global Cybersecurity Index, the National Cyber Security Index, the UN E-Government Development Index, World Bank indicators and income classes, and the CSIS/CISSM incident database. The case studies we chose highlighted laws, audit reports, official statements and incident reporting.</p>
+<p>We chose to use case studies that highlighted the investments that countries had put into their cybersecurity initiatives. Case studies that did not emphasize the economic investments and legal frameworks that the countries were implementing were not included, as they did not align with our proposed research questions.</p>
 <h2>Limitations <small class="sans" style="font-size:.8rem;color:var(--mut)">(tap to open)</small></h2>
 <details><summary>Small sample</summary><p>Eight countries are too few for statistical conclusions, and correlation does not show cause.</p></details>
 <details><summary>Indexes measure existence, not effect</summary><p>Scores show whether measures exist, not whether they work.</p></details>
@@ -171,8 +157,8 @@ const D=[
 {n:"Singapore",g:"B",inc:"High",gni:88000,gci:99.86,tier:1,ncsi:85,net:96,win:2},
 {n:"South Africa",g:"C",inc:"Upper-middle",gni:6200,gci:86.25,tier:2,ncsi:51.67},
 {n:"Brazil",g:"C",inc:"Upper-middle",gni:10500,gci:96.38,tier:1,ncsi:72.5},
-{n:"Rwanda",g:"D",inc:"Low",gni:960,gci:null,tier:1,cap:19.76},
-{n:"Burkina Faso",g:"D",inc:"Low",gni:830,gci:null,tier:3,cap:11.61,win:48}];
+{n:"Rwanda",g:"D",inc:"Low",gni:960,gci:98.08,tier:1,cap:19.76},
+{n:"Burkina Faso",g:"D",inc:"Low",gni:830,gci:70.23,tier:3,cap:11.61,win:48}];
 const M=[{k:"gci",l:"ITU overall score",u:"0–100"},{k:"cap",l:"ITU capacity development",u:"out of 20"},{k:"ncsi",l:"NCSI score",u:"0–100"},{k:"net",l:"Internet users",u:"% of people"},{k:"win",l:"Incident-reporting window",u:"hours"},{k:"gni",l:"Income per person (approx.)",u:"USD"}];
 const GP={
 A:{rows:[["ITU tier and score","Tier 1, Role-modelling; 99.86 (2024)","Tier 1, Role-modelling; 100 (2024)"],["Legal framework","No standalone cyber law. FISMA, CIRCIA, FERPA and the National Cybersecurity Strategy","No standalone cyber law. UK Cyber Security Strategy, Data Protection Act 2018, UK GDPR (from 1 Jan 2021) [6] and the NIS Regulations"],["Technical capacity","NSA and U.S. Cyber Command provide threat intelligence and cyber defence; ranked among the highest globally for technical capacity. Capacity development is listed as an area of growth","NCSC, operating under GCHQ, provides incident response, threat intelligence and guidance; advanced national cyber defence. Capacity development is listed as an area of strength"],["Government organisation","CISA coordinates civilian cybersecurity; the Joint Cyber Defense Collaborative links government and private partners; 16 critical-infrastructure sectors [2]","NCSC is the national cybersecurity authority; separate programmes cover the NHS, defence, policing, education and public bodies [14,15,16]"],["Selected funding","$30 bn defence cyber funding in 2025 [3]; $200 m FCC schools and libraries [4]; $632.4 m for smaller federal entities (2026)","$210 m Government Cyber Action Plan; $90 m to help small businesses use NCSC services; $10 bn NHS technology and data investment [16]"]],
@@ -188,12 +174,12 @@ body:`<p>Brazil and South Africa rely on similar patchworks of laws, yet the ITU
 <p><b>South Africa.</b> Ransomware disrupted Transnet’s port and rail operations for about a week in July 2021 [C16]. The Department of Justice was also hit; the Information Regulator found its security licences had expired, fined it R5 million in 2023, and the department challenged the fine in court [C14]. In February 2024 an attack on the Government Pensions Administration Agency forced a shutdown; LockBit exposed 668 GB of data and services were disrupted for months (Group C page, source 7). IBM’s 2026 report puts the average breach cost for organisations in South Africa at US$3.04 million, up 22% [C1].</p>
 <h3>What other datasets add</h3><p>The NCSI gives Brazil 72.50 and South Africa 51.67, and ranks Brazil only 57th. Brazil’s cyber readiness matches its digital development (+0.74), while South Africa’s sits 14.13 points below it [C9]. South Africa’s UN e-government rank rose from 65th to 40th between 2022 and 2024, above Brazil’s [C17]. Our working reading is that South Africa has moved more services online than its security base yet supports.</p>`,
 chart:[{t:"ITU GCI 2024 overall score",items:[{l:"Brazil",v:96.38,g:"C"},{l:"South Africa",v:86.25,g:"C"}],n:"Source: ITU [C12]."},{t:"National Cyber Security Index score",items:[{l:"Brazil",v:72.5,g:"C"},{l:"South Africa",v:51.67,g:"C"}],n:"Source: e-Governance Academy [C9]."},{t:"Audit findings (percent of public bodies)",items:[{l:"Brazil (TCU)",v:57,t:"57%",g:"C"},{l:"South Africa (AG)",v:64,t:"64%",g:"C"}],n:"Brazil: surveyed federal bodies with no vulnerability management process (2022). South Africa: assessed entities with notable weaknesses (2024–25). Different audits, so not directly comparable."}]},
-D:{rows:[["ITU tier","Tier 1, Role-modelling; leads on legislation, cooperation and organisational measures [D11]","Tier 3, Establishing [D11]"],["Legal framework","Acceded to the Budapest Convention on Cybercrime in January 2025 [D7]","Law No. 014-2024 (July 2024), Art. 13: operators report critical-impact incidents and send technical data within 48 hours [D4]"],["Technical capacity","Capacity development 19.76 of 20 [D11]; RISA trains in areas such as PKI and infrastructure operations; NCSA offers national certifications [D8,D19,D21]","Capacity development 11.61 of 20 [D11]; ANSSI audited 64 platforms and monitored 20 in the first year [D13]; US$200,000 allocated through a World Bank fund in October 2023 [D25]"],["Government organisation","RISA (est. 2017) and NCSA [D8,D20]; annual awareness month with a student challenge [D16,D17]","ANSSI is the national information-systems security agency; its 2027–2031 plan prioritises technical operations and workforce expertise [D1]"]],
+D:{rows:[["ITU tier","Tier 1, Role-modelling; overall score 98.08; leads on legislation, cooperation and organisational measures [D11]","Tier 3, Establishing; overall score 70.23 [D11]"],["Legal framework","Acceded to the Budapest Convention on Cybercrime in January 2025 [D7]","Law No. 014-2024 (July 2024), Art. 13: operators report critical-impact incidents and send technical data within 48 hours [D4]"],["Technical capacity","Capacity development 19.76 of 20 [D11]; RISA trains in areas such as PKI and infrastructure operations; NCSA offers national certifications [D8,D19,D21]","Capacity development 11.61 of 20 [D11]; ANSSI audited 64 platforms and monitored 20 in the first year [D13]; US$200,000 allocated through a World Bank fund in October 2023 [D25]"],["Government organisation","RISA (est. 2017) and NCSA [D8,D20]; annual awareness month with a student challenge [D16,D17]","ANSSI is the national information-systems security agency; its 2027–2031 plan prioritises technical operations and workforce expertise [D1]"]],
 note:"Both countries are classified low income by the World Bank [D27].",
 body:`<p>The two countries show how much readiness can differ within the same income class. The largest gap is capacity development (19.76 versus 11.61 out of 20) [D11].</p>
 <h3>Rwanda</h3><p>Rwanda’s strong ratings come with a caution. Freedom House describes strict state control and extensive surveillance online [D9], and a University of Washington Jackson School profile argues that RISA and NCSA work alongside legal frameworks that enable surveillance [D18]. Amnesty International’s 2021 Pegasus Project reporting said Rwandan authorities selected thousands of activists, journalists and politicians as potential targets of NSO spyware [D2]. The question for our research is whether cyber readiness means the same thing when the systems also serve surveillance.</p>
 <h3>Burkina Faso</h3><p>On 16 November 2024 a cyberattack halted the IT system of the cotton company SOFITEX; it restored systems from backups while a crisis team kept services running, and its statement left the cause open (Group D page, source 24). The company became wholly state-owned in 2026 [D23], so that expertise now sits within a government entity. Limited reporting makes it hard to know how many attacks go unreported or unresolved. Rwanda’s security investment grew alongside a broader digital programme that expanded broadband and public digital services [D22], a setting Burkina Faso does not have to the same degree.</p>`,
-chart:[{t:"ITU capacity development sub-score (out of 20)",items:[{l:"Rwanda",v:19.76,g:"D"},{l:"Burkina Faso",v:11.61,g:"D"}],n:"Source: ITU GCI 2024 [D11]."}]}};
+chart:[{t:"ITU GCI 2024 overall score",items:[{l:"Rwanda",v:98.08,g:"D"},{l:"Burkina Faso",v:70.23,g:"D"}],n:"Source: ITU GCI 2024 [D11]."},{t:"ITU capacity development sub-score (out of 20)",items:[{l:"Rwanda",v:19.76,g:"D"},{l:"Burkina Faso",v:11.61,g:"D"}],n:"Source: ITU GCI 2024 [D11]."}]}};
 const R=t=>'<ul class="refs">'+t.trim().split("\n").map(l=>{const i=l.indexOf("|");return `<li>[${l.slice(0,i)}] ${l.slice(i+1)}</li>`}).join("")+"</ul>";
 GP.D.full=`<div class="research">
 <h3>Rwanda</h3>
@@ -396,9 +382,9 @@ GP.B.src=`<h3>China Sources</h3>`+R(`
 9|Personal Data Protection Commission (PDPC) Singapore: Official guidance on mandatory data breach notifications and enforcement under the PDPA. <a href="https://www.pdpc.gov.sg/">PDPC Official Guidelines</a>
 10|International Telecommunication Union (ITU): Global Cybersecurity Index (GCI) v5 (2024) benchmark dataset and country scores for Singapore (99.86) and China (91.73). <a href="https://www.itu.int/en/ITU-D/Cybersecurity/Pages/global-cybersecurity-index.aspx">ITU Global Cybersecurity Index</a>`);
 Object.values(GP).forEach(p=>{p.rows=p.rows.map(r=>r.map(c=>c.replace(/\[([^\]]+)\]/g,(m,x)=>"["+x.replace(/[A-Z](?=\d)/g,"")+"]")))});
-function mini(sel,c){if(!c)return;$(sel).innerHTML=c.map(ch=>{const mx=Math.max(...ch.items.map(i=>i.v)),H=ch.items.length*38+10;return `<figure style="margin:14px 0"><figcaption class="sans" style="font-weight:700">${ch.t}</figcaption><svg viewBox="0 0 700 ${H}" role="img" aria-label="${ch.t}">`+ch.items.map((i,n)=>{const y=n*38+6,w=Math.max(i.v/mx*400,3);return `<text x="0" y="${y+18}">${i.l}</text><rect x="210" y="${y}" width="${w}" height="26" rx="3" fill="${G[i.g].c}"/><text x="${216+w}" y="${y+18}">${i.t||i.v}</text>`}).join("")+`</svg><figcaption class="note">${ch.n}</figcaption></figure>`}).join("")}
+function mini(sel,c){if(!c)return;$(sel).innerHTML=c.map(ch=>{const mx=Math.max(...ch.items.map(i=>i.v)),H=ch.items.length*38+10;return `<figure style="margin:14px 0"><figcaption class="sans" style="font-weight:700">${ch.t}</figcaption><svg viewBox="0 0 700 ${H}" role="img" aria-label="${ch.t}">`+ch.items.map((i,n)=>{const y=n*38+6,w=Math.max(i.v/mx*400,3);return `<text x="0" y="${y+18}">${i.l}</text><rect x="210" y="${y}" width="${w}" height="26" rx="3" fill="${G[i.g].c}"/><text x="${216+w}" y="${y+18}">${i.t||i.v}</text>`}).join("")+`</svg><figcaption class="note">${ch.n.replace(/\[([^\]]+)\]/g,(m,x)=>"["+x.replace(/[A-Z](?=\d)/g,"")+"]")}</figcaption></figure>`}).join("")}
 const $=s=>document.querySelector(s),E=(t,h,a={})=>{const e=document.createElement(t);e.innerHTML=h;Object.assign(e,a);return e};
-const pages=[["home","Home"],["why","Why"],["story","Story"],["explorer","Explorer"],["gA","Group A"],["gB","Group B"],["gC","Group C"],["gD","Group D"],["implications","Implications"],["takeaways","Takeaways"],["method","Method"],["sources","Sources"]];
+const pages=[["home","Home"],["why","Why"],["story","Story"],["explorer","Explorer"],["gA","Group A"],["gB","Group B"],["gC","Group C"],["gD","Group D"],["takeaways","Takeaways"],["method","Methodology"],["sources","Sources"]];
 const nav=$("#nav");pages.forEach(([id,l])=>nav.append(E("a",l,{href:"#"+id})));
 function route(){const id=(location.hash||"#home").slice(1);const ok=document.getElementById(id)?id:"home";
 document.querySelectorAll("section.page").forEach(s=>s.classList.toggle("on",s.id===ok));
@@ -424,8 +410,6 @@ let srt="def";
 function mkChips(el,list,cur,set){el.innerHTML="";list.forEach(([k,l])=>{const b=E("button",l,{className:"chip",type:"button"});b.setAttribute("aria-pressed",String(k===cur));b.onclick=()=>{set(k);draw()};el.append(b)})}
 function chips(){
  mkChips($("#gf"),[["all","All groups"],...Object.keys(G).map(k=>[k,G[k].n])],gsel,v=>gsel=v);
- mkChips($("#mf"),M.map(m=>[m.k,m.l]),msel,v=>msel=v);
- mkChips($("#sf"),[["def","Default order"],["hi","High to low"],["lo","Low to high"]],srt,v=>srt=v);
 }
 function showC(n){const d=D.find(x=>x.n===n);if(!d)return;const f=v=>v==null?"not reported":v;
  $("#cd").innerHTML=`<b>${d.n}</b> (${G[d.g].n}, World Bank ${d.inc}) · ITU tier: ${d.tier?TN[d.tier]:"not reported"} · ITU score: ${f(d.gci)} · Capacity: ${f(d.cap)} · NCSI: ${f(d.ncsi)} · Internet users: ${f(d.net)} · Reporting window (h): ${f(d.win)} · <a href="#g${d.g}">Open ${G[d.g].n} page</a>`}
@@ -434,16 +418,7 @@ const EV=[["Nov 2020","Brazil: court ransomware","Ransomware hit Brazil’s Supe
 function timeline(){const b=$("#tlb"),p=$("#tld");EV.forEach(e=>{const x=E("button",`<b>${e[0]}</b> ${e[1]}`,{className:"chip",type:"button"});x.style.borderColor=G[e[3]].c;x.setAttribute("aria-pressed","false");x.onclick=()=>{[...b.children].forEach(y=>y.setAttribute("aria-pressed",String(y===x)));p.innerHTML=`<b>${e[0]}: ${e[1]}</b><br>${e[2]}`;p.style.borderColor=G[e[3]].c};b.append(x)})}
 function initTabs(){document.querySelectorAll(".tabset").forEach(ts=>{const bs=[...ts.querySelectorAll(".chip")],ps=[...ts.querySelectorAll(".panel")],go=i=>{bs.forEach((b,j)=>b.setAttribute("aria-pressed",String(i===j)));ps.forEach((p,j)=>p.hidden=i!==j)};bs.forEach((b,i)=>b.onclick=()=>go(i));go(0)})}
 function counters(){if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;document.querySelectorAll("[data-n]").forEach(el=>{const n=+el.dataset.n;let i=0;el.textContent=0;const t=setInterval(()=>{el.textContent=++i;if(i>=n)clearInterval(t)},110)})}
-function bar(){
- const m=M.find(x=>x.k===msel),d=D.filter(x=>gsel==="all"||x.g===gsel).sort((p,q)=>srt==="def"?0:srt==="hi"?(q[msel]??-1)-(p[msel]??-1):(p[msel]??1e9)-(q[msel]??1e9));
- const vals=d.map(x=>x[msel]).filter(v=>v!=null),mx=Math.max(...vals,1);
- const H=d.length*40+30;let s=`<svg viewBox="0 0 700 ${H}"><title>${m.l}</title>`;
- d.forEach((x,i)=>{const y=i*40+10,v=x[msel],w=v==null?0:v/mx*430;
- s+=`<text data-c="${x.n}" style="cursor:pointer" x="0" y="${y+17}">${x.n}</text><rect data-c="${x.n}" style="cursor:pointer" x="120" y="${y}" width="${w}" height="26" fill="${G[x.g].c}" rx="3"/>`+
- (v==null?`<text x="126" y="${y+17}" style="fill:var(--mut)">not reported</text>`:`<text x="${126+w}" y="${y+17}">${v.toLocaleString()}</text>`)});
- $("#bar").innerHTML=s+`</svg>`;
- $("#barnote").textContent=`Each bar is one country, coloured by group. Unit: ${m.u}. `+(msel==="gni"?"Income values are approximate World Bank figures; verify before reuse.":vals.length?"Bars are scaled to the largest value shown.":"No country in this filter has a value for this metric in our sources.");
-}
+const OFF={"United States":16,"Singapore":32,"Brazil":6,"China":20};
 function scatter(){
  const p=D.filter(d=>d.tier||d.gci!=null),W=700,H=380,L=60,B=50,x0=2.7,x1=5,x=v=>L+(Math.log10(v)-x0)/(x1-x0)*(W-L-20),y=v=>H-B-v/100*(H-B-20);
  let s=`<svg viewBox="0 0 ${W} ${H}"><title>Cyber-readiness vs income</title>`;
@@ -452,7 +427,7 @@ function scatter(){
  s+=`<text x="${W/2}" y="${H-6}" text-anchor="middle">Income per person, USD (log scale, approximate)</text><text transform="translate(14 ${H/2}) rotate(-90)" text-anchor="middle">ITU readiness score</text>`;
  p.forEach(d=>{const c=G[d.g].c,X=x(d.gni);
   if(d.gci==null){const[a,b]=TR[d.tier];s+=`<line data-c="${d.n}" style="cursor:pointer" x1="${X}" x2="${X}" y1="${y(b)}" y2="${y(a)}" stroke="${c}" stroke-width="9" stroke-linecap="round" opacity=".75"/><text x="${X+12}" y="${y((a+b)/2)+4}">${d.n} (${"T"+d.tier})</text>`}
-  else s+=`<circle data-c="${d.n}" style="cursor:pointer" cx="${X}" cy="${y(d.gci)}" r="7" fill="${c}" stroke="var(--fg)" stroke-width="2"/><text x="${X+12}" y="${y(d.gci)+4}">${d.n} (${d.gci})</text>`});
+  else s+=`<circle data-c="${d.n}" style="cursor:pointer" cx="${X}" cy="${y(d.gci)}" r="7" fill="${c}" stroke="var(--fg)" stroke-width="2"/><text x="${X>450?X-12:X+12}" text-anchor="${X>450?"end":"start"}" y="${y(d.gci)+4+(OFF[d.n]||0)}">${d.n} (${d.gci})</text>`});
  $("#sc").innerHTML=s+"</svg>"}
 function gciChart(){
  const d=D.filter(x=>gsel==="all"||x.g===gsel),X=v=>150+v/100*530,H=d.length*34+70;
@@ -464,10 +439,8 @@ function gciChart(){
   if(x.gci!=null)s+=`<circle data-c="${x.n}" style="cursor:pointer" cx="${X(x.gci)}" cy="${y+13}" r="8" fill="${G[x.g].c}" stroke="var(--fg)" stroke-width="2"/><text x="${X(x.gci)-12}" y="${y+17}" text-anchor="end" style="font-weight:700">${x.gci}</text>`});
  const ay=d.length*34+50;[0,25,50,75,100].forEach(v=>s+=`<text x="${X(v)}" y="${ay}" text-anchor="middle">${v}</text>`);
  $("#gci").innerHTML=s+`<text x="${X(50)}" y="${ay+14}" text-anchor="middle">ITU GCI 2024 overall score (0–100)</text></svg>`}
-function table(){
- const f=v=>v==null?"—":v,t=$("#dt");t.innerHTML=`<tr><th>Country</th><th>World Bank income</th><th>ITU tier</th><th>ITU score</th><th>Capacity (of 20)</th><th>NCSI</th><th>Internet users (%)</th><th>Reporting window (h)</th><th>Income (approx. USD)</th></tr>`+D.map(d=>`<tr><th scope="row">${d.n}</th><td>${d.inc}</td><td>${d.tier?TN[d.tier]:"—"}</td><td>${f(d.gci)}</td><td>${f(d.cap)}</td><td>${f(d.ncsi)}</td><td>${f(d.net)}</td><td>${f(d.win)}</td><td>${d.gni.toLocaleString()}</td></tr>`).join("")}
-function draw(){chips();bar();gciChart();scatter()}
-table();draw();timeline();initTabs();counters();route();
+function draw(){chips();gciChart();scatter()}
+draw();timeline();initTabs();counters();route();
 </script>
 </body>
 </html>
