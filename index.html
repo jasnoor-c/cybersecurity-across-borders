@@ -65,6 +65,7 @@ tr.hl td,tr.hl th{background:#fff6e6}
 details{border:1px solid var(--line);padding:10px 18px;margin:10px 0}summary{cursor:pointer;font-weight:700;color:var(--teal)}details[open]{background:var(--tealbg)}
 .panel{background:var(--tealbg);border-radius:20px;padding:6px 18px;margin-top:8px}
 .refs{list-style:none;padding:0;font-size:.9rem;word-break:break-word}.refs li{margin:6px 0}.research h3{margin-top:1.4em}.research p{margin:.7em 0}
+footer{background:var(--nav);margin-top:30px;padding:22px 18px;text-align:center;border-radius:28px 28px 0 0;font:.92rem/1.7 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--fg)}footer b{color:var(--teal)}
 </style>
 </head>
 <body>
@@ -142,15 +143,17 @@ details{border:1px solid var(--line);padding:10px 18px;margin:10px 0}summary{cur
 <details><summary>GDP alone is a weak correlator</summary><p>GDP alone is probably a weak correlator with cybersecurity readiness. Future work should probably take into account size of tech sector, general technological education, and government type (authoritarian, democracy, parliamentary, etc.) to better cover what could be associated causes for building a good cybersecurity framework.</p></details>
 <details><summary>Data collection challenges</summary><p>It caused some issues with our data collection across certain countries. As indicated during our presentation, the inclusion of countries like China and Singapore confused some students during the presentation since their economic realities have shifted so quickly that sourcing on cyber readiness and coming to careful conclusions on how that correlates to cyber readiness at time of reporting</p></details></section>
 
-<section class="page" id="sources"><h1>Sources</h1>
+<section class="page" id="sources"><h1>References</h1>
 <h2>Datasets</h2>
 <ul><li>ITU, Global Cybersecurity Index 2024 (5th edition).</li><li>e-Governance Academy, National Cyber Security Index.</li><li>UN DESA, E-Government Development Index 2024.</li><li>IBM, Cost of a Data Breach (as reported in secondary coverage).</li><li>World Bank, Country and Lending Groups and World Development Indicators.</li><li>Freedom House, Freedom on the Net 2025.</li><li>CSIS/CISSM cyber events database; World Bank World Development Indicators.</li></ul>
 <p>The World Bank Worldwide Governance Indicators could support further correlation work.</p>
-<h2>Source lists by group</h2><p>Each country group page ends with its full source list: <a href="#gA">Group A</a>, <a href="#gB">Group B</a>, <a href="#gC">Group C</a> and <a href="#gD">Group D</a>.</p></section>
+<h2>AI Attestation</h2><p>Generative AI was used only to design and code this website’s layout and interactive features; all research, case studies, analysis, and written conclusions were completed by the authors. AI-assisted code was reviewed by the authors before publication.</p>
+<h2>Reference lists by group</h2><p>Each country group page ends with its full reference list: <a href="#gA">Group A</a>, <a href="#gB">Group B</a>, <a href="#gC">Group C</a> and <a href="#gD">Group D</a>.</p></section>
 
 
 
 </main>
+<footer><p><b>Group:</b> Ctrl+Alt+Elite</p><p><b>Team members:</b> Sophia Tounalom, Anmol Gill, Jasnoor Chimni, and George Lee</p><p><b>Class:</b> INFO 410: Cybersecurity Strategies and Policies</p></footer>
 <script>
 const G={A:{n:"Group A",c:"var(--gA)",s:"●"},B:{n:"Group B",c:"var(--gB)",s:"■"},C:{n:"Group C",c:"var(--gC)",s:"▲"},D:{n:"Group D",c:"var(--gD)",s:"◆"}};
 const TR={1:[95,100],2:[85,95],3:[70,85],4:[55,70],5:[0,55]},TN=["","Tier 1 Role-modeling","Tier 2 Advancing","Tier 3 Establishing","Tier 4 Evolving","Tier 5 Building"];
@@ -390,10 +393,11 @@ GP.B.src=R(`
 10|International Telecommunication Union (ITU): Global Cybersecurity Index (GCI) v5 (2024) benchmark dataset and country scores for Singapore (99.86) and China (91.73). <a href="https://www.itu.int/en/ITU-D/Cybersecurity/Pages/global-cybersecurity-index.aspx">ITU Global Cybersecurity Index</a>
 11|World Bank: World Development Indicators (WDI) dataset for GNI per capita income classifications and national internet penetration rates. <a href="https://databank.worldbank.org/source/world-development-indicators">World Bank WDI</a>
 12|e-Governance Academy: National Cyber Security Index (NCSI) global ranking dataset and country preparedness scores. <a href="https://ncsi.ega.ee/ncsi-index/">e-Governance Academy NCSI</a>`);
+GP.C.rows=GP.C.rows.map(r=>[r[0],r[2],r[1]]);
 Object.values(GP).forEach(p=>{p.rows=p.rows.map(r=>r.map(c=>c.replace(/\[([^\]]+)\]/g,(m,x)=>"["+x.replace(/[A-Z](?=\d)/g,"")+"]")))});
 function mini(sel,c){if(!c)return;$(sel).innerHTML=c.map(ch=>{const mx=Math.max(...ch.items.map(i=>i.v)),H=ch.items.length*38+10;return `<figure style="margin:14px 0"><figcaption class="sans" style="font-weight:700">${ch.t}</figcaption><svg viewBox="0 0 700 ${H}" role="img" aria-label="${ch.t}">`+ch.items.map((i,n)=>{const y=n*38+6,w=Math.max(i.v/mx*400,3);return `<text x="0" y="${y+18}">${i.l}</text><rect x="210" y="${y}" width="${w}" height="26" rx="3" fill="${G[i.g].c}"/><text x="${216+w}" y="${y+18}">${i.t||i.v}</text>`}).join("")+`</svg><figcaption class="note">${ch.n.replace(/\[([^\]]+)\]/g,(m,x)=>"["+x.replace(/[A-Z](?=\d)/g,"")+"]")}</figcaption></figure>`}).join("")}
 const $=s=>document.querySelector(s),E=(t,h,a={})=>{const e=document.createElement(t);e.innerHTML=h;Object.assign(e,a);return e};
-const pages=[["home","Home"],["why","Why"],["story","Story"],["explorer","Explorer"],["gA","Group A"],["gB","Group B"],["gC","Group C"],["gD","Group D"],["takeaways","Takeaways"],["method","Methodology"],["sources","Sources"]];
+const pages=[["home","Home"],["why","Why"],["story","Story"],["explorer","Explorer"],["gA","Group A"],["gB","Group B"],["gC","Group C"],["gD","Group D"],["takeaways","Takeaways"],["method","Methodology"],["sources","References"]];
 const nav=$("#nav");pages.forEach(([id,l])=>nav.append(E("a",l,{href:"#"+id})));
 function route(){const id=(location.hash||"#home").slice(1);const ok=document.getElementById(id)?id:"home";
 document.querySelectorAll("section.page").forEach(s=>s.classList.toggle("on",s.id===ok));
@@ -409,7 +413,7 @@ Object.keys(G).forEach(k=>{
  const s=E("section",`<h1 style="border-left:8px solid ${G[k].c};padding-left:12px">${G[k].n}: ${sub(k)}</h1>
  <p>${a.n} ${tagI(a.inc)} &nbsp; ${b.n} ${tagI(b.inc)}</p>
  <h2>Compare by dimension</h2><div class="chips" id="dm${k}" role="group" aria-label="Filter comparison rows"></div><div class="scroll"><table><caption class="sans" style="text-align:left;padding:4px 0">Side-by-side comparison</caption><tr><th scope="col">Dimension</th><th scope="col">${a.n}</th><th scope="col">${b.n}</th></tr>${P.rows.map(r=>`<tr data-dim="${r[0]}"><th scope="row">${r[0]}</th><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("")}</table></div>
- <p class="note">${P.note}</p>${P.chart?`<h2>Charts</h2><div id="mb${k}"></div>`:""}<h2>Research</h2>${P.full}<h2>Sources</h2>${P.src}`,{id:"g"+k,className:"page"});$("#groups").append(s);mini("#mb"+k,P.chart);
+ <p class="note">${P.note}</p>${P.chart?`<h2>Charts</h2><div id="mb${k}"></div>`:""}<h2>Research</h2>${P.full}<h2>References</h2>${P.src}`,{id:"g"+k,className:"page"});$("#groups").append(s);mini("#mb"+k,P.chart);
  const dc=s.querySelector("#dm"+k);["All",...P.rows.map(r=>r[0])].forEach(l=>{const bt=E("button",l,{className:"chip"});bt.setAttribute("aria-pressed",l==="All");bt.onclick=()=>{dc.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===bt));s.querySelectorAll("tr[data-dim]").forEach(r=>r.style.display=l==="All"||r.dataset.dim===l?"":"none")};dc.append(bt)});
  s.querySelectorAll("tr[data-dim]").forEach(r=>r.onclick=()=>r.classList.toggle("hl"));
 });
